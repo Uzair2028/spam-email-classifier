@@ -49,3 +49,5 @@ streamlit run app.py
 Use Deep Learning (LSTM / BERT)
 Improve dataset balance
 Deploy on cloud (AWS / HuggingFace Spaces)
+<img width="654" height="342" alt="spam 2" src="https://github.com/user-attachments/assets/ed5df870-f480-4b34-abf4-1be7999c4090" />
+<img width="655" height="327" alt="spam 1" src="https://github.com/user-attachments/assets/5310daef-8b6c-4407-b9d5-80a5797ed316" />
