@@ -31,3 +31,21 @@ This project is an end-to-end Machine Learning application that detects whether 
 ---
 
 ## 📂 Project Structure
+app.py
+model.pkl
+vectorizer.pkl
+requirements.txt
+
+
+---
+
+## ▶️ How to Run
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+
+💡 Future Improvements
+Use Deep Learning (LSTM / BERT)
+Improve dataset balance
+Deploy on cloud (AWS / HuggingFace Spaces)
